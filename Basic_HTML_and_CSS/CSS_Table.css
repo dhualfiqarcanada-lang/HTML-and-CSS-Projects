@@ -1,0 +1,31 @@
+/* Overall table layout and borders */
+table {
+    width: 100%;
+    max-width: 650px;
+    border-collapse: collapse;
+    border: 2px solid black;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Header colors */
+th {
+    background-color: black;
+    color: cornsilk;
+}
+
+/* Data cell colors */
+td {
+    background-color: darkgreen;
+    color: white;
+}
+
+/* Change cell colors when the mouse is over a cell */
+td:hover {
+    background-color: yellow;
+    color: black;
+}

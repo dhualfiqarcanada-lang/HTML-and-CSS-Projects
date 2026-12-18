@@ -1,0 +1,9 @@
+/* Use Roman numerals for the ordered list. */
+ol {
+    list-style-type: upper-roman;
+}
+
+/* Use square bullets for the unordered list. */
+ul {
+    list-style-type: square;
+}

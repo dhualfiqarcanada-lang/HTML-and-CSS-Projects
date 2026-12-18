@@ -1,0 +1,31 @@
+body {
+    font-family: Arial;
+    background-color: #f4f7ff;
+}
+
+.content {
+    padding: 20px;
+    border: 2px solid blue;
+}
+
+h1 {
+    color: blue;
+}
+
+p {
+    color: green;
+    text-align: right;
+}
+
+.first {
+    color: red;
+}
+
+.second {
+    color: green;
+}
+
+.new-text {
+    color: purple;
+    text-align: center;
+}
