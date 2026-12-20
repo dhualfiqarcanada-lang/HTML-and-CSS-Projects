@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore The Pet Shop: discover cats, dogs, rabbits, guinea pigs, fish, and reptiles, plus pet care tips and videos.">
+    <title>The Pet Shop</title>
+</head>
+<body id="top">
+    <!-- NAVBAR -->
+    <nav>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+        <ul>
+            <li><a href="#cat">Cats &amp; Kittens</a></li>
+            <li><a href="#dog">Dogs &amp; Puppies</a></li>
+            <li><a href="#rabbit">Rabbits</a></li>
+            <li><a href="#guineapig">Guinea Pigs</a></li>
+            <li><a href="#fish">Fish</a></li>
+            <li><a href="#reptile">Reptiles</a></li>
+            <li><a href="#pet-care-article">Pet Care Tips</a></li>
+            <li><a href="#video">Videos</a></li>
+            <li><a href="#audio">Audio</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Welcome to The Pet Shop!</h1>
+    </header>
+
+    <!-- Highlighted quote requested for Basic HTML Website Challenge -->
+    <blockquote>
+        <p>“Until one has loved an animal, a part of one's soul remains unawakened.”</p>
+        <footer>— <cite>Anatole France</cite></footer>
+    </blockquote>
+
+
+    <!-- BOOKMARKS ASSIGNMENT: each href="#name" jumps to matching id="name" -->
+    <nav aria-label="Jump to a section">
+        <h2>Quick Bookmarks</h2>
+        <p>
+            <a href="#cat">Cats</a> |
+            <a href="#dog">Dogs</a> |
+            <a href="#rabbit">Rabbits</a> |
+            <a href="#guineapig">Guinea Pigs</a> |
+            <a href="#fish">Fish</a> |
+            <a href="#reptile">Reptiles</a> |
+            <a href="#pet-care-article">Pet Care Tips</a> |
+            <a href="#video">Video</a> |
+            <a href="#audio">Audio</a> |
+            <a href="#footer">Footer</a>
+        </p>
+    </nav>
+
+    <!-- PET IMAGES -->
+    <main>
+        <section>
+            <h2>Pick a Pet!</h2>
+
+            <div id="cat">
+                <h3>Cats &amp; Kittens</h3>
+                <img src="images/cat.jpg" alt="A cat featured in the Cats and Kittens section" width="500" style="max-width: 100%; height: auto;" loading="lazy">
+                <p><a href="#top">Back to top</a></p>
+            </div>
+
+            <div id="dog">
+                <h3>Dogs &amp; Puppies</h3>
+                <img src="images/dog.jpg" alt="A dog featured in the Dogs and Puppies section" width="500" style="max-width: 100%; height: auto;" loading="lazy">
+                <p><a href="#top">Back to top</a></p>
+            </div>
+
+            <div id="rabbit">
+                <h3>Rabbits</h3>
+                <img src="images/rabbit.jpg" alt="A rabbit featured in the Rabbits section" width="500" style="max-width: 100%; height: auto;" loading="lazy">
+                <p><a href="#top">Back to top</a></p>
+            </div>
+
+            <div id="guineapig">
+                <h3>Guinea Pigs</h3>
+                <img src="images/guineapig.jpg" alt="A guinea pig featured in the Guinea Pigs section" width="500" style="max-width: 100%; height: auto;" loading="lazy">
+                <p><a href="#top">Back to top</a></p>
+            </div>
+
+            <div id="fish">
+                <h3>Fish</h3>
+                <img src="images/fish.jpg" alt="A fish featured in the Fish section" width="500" style="max-width: 100%; height: auto;" loading="lazy">
+                <p><a href="#top">Back to top</a></p>
+            </div>
+
+            <div id="reptile">
+                <h3>Reptiles</h3>
+                <img src="images/reptile.jpg" alt="A reptile featured in the Reptiles section" width="500" style="max-width: 100%; height: auto;" loading="lazy">
+                <p><a href="#top">Back to top</a></p>
+            </div>
+        </section>
+
+
+        <!-- EM TAG ASSIGNMENT -->
+        <section>
+            <h2>Learn More About Pets</h2>
+            <p>At The Pet Shop, we <em>love and care for animals</em>!</p>
+            <p>
+                <a href="https://www.petfinder.com/" target="_blank" rel="noopener noreferrer">
+                    <em>Visit Petfinder to learn more about pets</em>
+                </a>
+            </p>
+        </section>
+
+        <!-- HTML TAGS CHALLENGE -->
+        <article id="pet-care-article">
+            <h2>Pet Care Tips</h2>
+            <p>Taking care of a pet means providing food, water, exercise, and kindness.</p>
+            <p>Article updated on <time datetime="2026-12-19">December 19, 2026</time>.</p>
+            <details>
+                <summary>How can I keep my pet healthy?</summary>
+                <p>Give your pet fresh water, nutritious food, a safe home, and regular veterinary care.</p>
+            </details>
+        </article>
+
+        <!-- VIDEO AND AUDIO TAGS ASSIGNMENT -->
+        <section id="video">
+            <h2>Pet Videos</h2>
+            <p>A short slideshow featuring our six pet pictures:</p>
+            <video width="640" height="360" controls preload="metadata" poster="images/cat.jpg" style="max-width:100%; height:auto;">
+                <source src="videos/pets.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <section id="audio">
+            <h2>Pet Shop Audio</h2>
+            <p>Play a short sample melody:</p>
+            <audio controls preload="metadata">
+                <source src="audio/sample-melody.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+        </section>
+    </main>
+
+    <!-- Image note: animal visuals generated with Microsoft Copilot. -->
+    <!-- FOOTER -->
+    <footer id="footer">
+        <p><a href="#top">Back to top &uarr;</a></p>
+        <p>The Pet Shop &copy;</p>
+        <p>123 Square Ave<br>Portland, OR 97204</p>
+        <p>503-234-3966</p>
+    </footer>
+    <!-- Visual in this file was generated with Microsoft Copilot. -->
+</body>
+</html>
